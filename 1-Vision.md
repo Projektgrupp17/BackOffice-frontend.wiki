@@ -4,12 +4,14 @@ The back office frontend will consist of a single page application (SPA) where c
 
 
 ### Requirement (must)
-
-A client can request target audience by specifing interests common to it's audience.
-
+- Secure log in for clients
+- History of past orders
+- z
+A client fills out an order and supplies: the media to be advertised, start- and stopdate and  requests target audience by specifing interests common to it's audience.
 
 ### Should
-
+- Status for orders (pending/confirmed/deployed/ended)
+-  
 ### Could
 
 ### Won't
