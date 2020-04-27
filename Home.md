@@ -6,3 +6,4 @@ These are the pages you can find on the wiki
 * **Architecture** see [link](https://github.com/Projektgrupp17/BackOffice-frontend/wiki/2-Architecture)
 * **Test** see link
 * **CI/CD** see link 
+* **API** see link
